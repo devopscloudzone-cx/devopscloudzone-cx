@@ -6,72 +6,100 @@
     <title>Services | DevOps Cloud Zone</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="assets/css/style.css">
+    <meta name="description"
+        content="DevOps Cloud Zone offers cloud architecture, DevOps automation, CI/CD pipelines, and Infrastructure as Code services.">
+
+    <link rel="stylesheet" href="/assets/css/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
         rel="stylesheet">
-    <script src="assets/js/include.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <script src="/assets/js/include.js"></script>
 </head>
 
 <body>
 
-    <!-- NAVBAR -->
     <div id="header"></div>
 
-    <section class="hero fade-up" style="padding:80px 20px;">
-        <h1>Our Services</h1>
-        <p>End-to-end cloud and DevOps solutions designed for speed, scale, and reliability.</p>
-    </section>
+    <main>
 
-    <!-- SERVICE 1 -->
-    <section class="service-section fade-up">
-        <h2>Cloud Architecture & Migration</h2>
-        <p>Design and migrate secure, scalable cloud environments.</p>
+        <!-- HERO -->
+        <section class="hero hero-inner fade-up">
+            <h1>Our Services</h1>
+            <p>End-to-end cloud and DevOps solutions built for speed, scale, and reliability.</p>
+        </section>
 
-        <div class="diagram">
-            <div class="box">On-Prem / Legacy</div>
-            <div class="arrow">→</div>
-            <div class="box highlight">Cloud Architecture</div>
-            <div class="arrow">→</div>
-            <div class="box">Scalable Platform</div>
-        </div>
-    </section>
+        <!-- SERVICES GRID -->
+        <section class="services-grid">
 
-    <!-- SERVICE 2 -->
-    <section class="service-section fade-up">
-        <h2>CI/CD & DevOps Automation</h2>
-        <p>Automated pipelines for faster and safer releases.</p>
+            <!-- SERVICE CARD -->
+            <div class="service-card fade-up delay-1">
+                <h3>Cloud Architecture & Migration</h3>
+                <p>
+                    Design and migrate secure, scalable cloud platforms on AWS, Azure, and GCP
+                    using cloud-native best practices.
+                </p>
 
-        <div class="diagram">
-            <div class="box">Code</div>
-            <div class="arrow">→</div>
-            <div class="box">Build</div>
-            <div class="arrow">→</div>
-            <div class="box">Test</div>
-            <div class="arrow">→</div>
-            <div class="box highlight">Deploy</div>
-        </div>
-    </section>
+                <div class="diagram">
+                    <div class="box">On-Prem</div>
+                    <div class="arrow">→</div>
+                    <div class="box highlight">Cloud Design</div>
+                    <div class="arrow">→</div>
+                    <div class="box">Scalable Platform</div>
+                </div>
+            </div>
 
-    <!-- SERVICE 3 -->
-    <section class="service-section fade-up">
-        <h2>Infrastructure as Code</h2>
-        <p>Repeatable, version-controlled infrastructure.</p>
+            <!-- SERVICE CARD -->
+            <div class="service-card fade-up delay-2">
+                <h3>DevOps & CI/CD Automation</h3>
+                <p>
+                    Build reliable CI/CD pipelines that accelerate releases while maintaining
+                    quality, security, and observability.
+                </p>
 
-        <div class="diagram">
-            <div class="box">Terraform / CF</div>
-            <div class="arrow">→</div>
-            <div class="box highlight">Cloud Resources</div>
-            <div class="arrow">→</div>
-            <div class="box">Monitoring</div>
-        </div>
-    </section>
+                <div class="diagram">
+                    <div class="box">Code</div>
+                    <div class="arrow">→</div>
+                    <div class="box">Build</div>
+                    <div class="arrow">→</div>
+                    <div class="box highlight">Deploy</div>
+                </div>
+            </div>
+
+            <!-- SERVICE CARD -->
+            <div class="service-card fade-up delay-3">
+                <h3>Infrastructure as Code</h3>
+                <p>
+                    Provision and manage infrastructure using Terraform and CloudFormation
+                    with full version control and repeatability.
+                </p>
+
+                <div class="diagram">
+                    <div class="box">IaC</div>
+                    <div class="arrow">→</div>
+                    <div class="box highlight">Cloud Resources</div>
+                    <div class="arrow">→</div>
+                    <div class="box">Monitoring</div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CTA -->
+        <section class="cta fade-up">
+            <h2>Need a tailored DevOps solution?</h2>
+            <p>Let’s design a cloud platform aligned to your business goals.</p>
+            <a href="/contact.html" class="btn-primary">Talk to an Expert</a>
+        </section>
+
+    </main>
 
     <div id="footer"></div>
 
     <!-- INCLUDE SCRIPT -->
     <script>
-        loadHTML("header", "assets/includes/header.html");
-        loadHTML("footer", "assets/includes/footer.html");
+        loadHTML("header", "/assets/includes/header.html");
+        loadHTML("footer", "/assets/includes/footer.html");
     </script>
 
 </body>

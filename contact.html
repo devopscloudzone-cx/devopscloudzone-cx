@@ -1,33 +1,109 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
+    <title>Contact Us | DevOpsCloudZone</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - DevOps Cloud Zone</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <meta name="description"
+        content="DevOps Cloud Zone helps businesses move from code to cloud using DevOps automation, cloud-native architecture, and CI/CD best practices.">
+
+    <link rel="stylesheet" href="/assets/css/style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+    <script src="/assets/js/include.js"></script>
 </head>
+
 <body>
-<nav class="navbar">
-    <a href="index.html" class="logo">DevOpsCloudZone</a>
-    <ul>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-</nav>
+    <!-- Header -->
+    <div id="header"></div>
 
-<section class="content">
-    <h2>Contact Us</h2>
-    <form>
-        <input type="text" name="name" placeholder="Your Name" required><br>
-        <input type="email" name="email" placeholder="Your Email" required><br>
-        <textarea name="message" placeholder="Your Message" rows="5" required></textarea><br>
-        <button type="submit">Send Message</button>
-    </form>
-</section>
+    <!-- Hero -->
+    <section class="hero hero-small fade-in">
+        <h1>Let’s Build Reliable Cloud Systems</h1>
+        <p>Talk to DevOps engineers who care about production readiness</p>
+    </section>
 
-<footer>
-    <p>© 2026 DevOps Cloud Zone</p>
-</footer>
+    <!-- Contact Section -->
+    <section class="section contact-section slide-up">
+        <div class="contact-grid">
+
+            <!-- Left: Contact Info -->
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>
+                    Whether you’re modernizing infrastructure, fixing reliability issues,
+                    or building cloud-native platforms — we can help.
+                </p>
+
+                <ul class="contact-list">
+                    <li>
+                        <span>📧</span>
+                        <a href="mailto:contact@devopscloudzone.com">
+                            contact@devopscloudzone.com
+                        </a>
+                    </li>
+                    <li>
+                        <span>🌍</span>
+                        Global | Remote Consulting
+                    </li>
+                    <li>
+                        <span>⚙️</span>
+                        Cloud • DevOps • SRE • Security
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Right: Contact Form -->
+            <div class="contact-form-card">
+                <h3>Send a Message</h3>
+
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Your name" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="your@email.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label>How can we help?</label>
+                        <textarea rows="5" placeholder="Briefly describe your requirement" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <!-- <section class="cta-section">
+        <h2>Production-Ready. Secure. Scalable.</h2>
+        <p>DevOpsCloudZone helps teams ship with confidence.</p>
+        <a href="services.html" class="btn-outline">Explore Services</a>
+    </section> -->
+
+    <!-- Footer -->
+    <div id="footer"></div>
+
+    <!-- INCLUDE SCRIPT -->
+    <script>
+        loadHTML("header", "/assets/includes/header.html");
+        loadHTML("footer", "/assets/includes/footer.html");
+    </script>
+
 </body>
+
 </html>

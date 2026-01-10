@@ -1,12 +1,12 @@
 function loadHTML(id, file) {
   fetch(file)
-    .then(function (response) {
+    .then(response => {
+      if (!response.ok) throw new Error(file + " not found");
       return response.text();
     })
-    .then(function (data) {
-      document.getElementById(id).innerHTML = data;
+    .then(data => {
+      const el = document.getElementById(id);
+      if (el) el.innerHTML = data;
     })
-    .catch(function (error) {
-      console.error("Error loading " + file, error);
-    })
+    .catch(err => console.error(err));
 }
